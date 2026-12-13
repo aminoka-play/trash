@@ -1,0 +1,39 @@
+
+/* Quick Amount buttons */
+.quick-amounts {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.quick-btn {
+  flex: 1;
+  padding: 7px 4px;
+}
+
+/* Reset button */
+.reset-btn {
+  display: block;
+  margin: 10px auto 0;
+}
+
+/* Copy result */
+.result-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.result-line p {
+  overflow-wrap: anywhere;
+}
+
+#copyBtn {
+  flex-shrink: 0;
+}
+
+#copyBtn:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
